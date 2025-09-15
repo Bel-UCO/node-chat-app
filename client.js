@@ -14,7 +14,7 @@ let username = "";
 let targetUsername = "";
 let impersonatingUsername = "";
 const users = new Map();
-let hasInitialized = false; // pastikan init hanya diproses sekali
+let hasInitialized = false; 
 
 // ---------------- RSA & Helper ----------------
 const { publicKey, privateKey } = crypto.generateKeyPairSync("rsa", {
